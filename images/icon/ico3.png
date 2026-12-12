@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">    
+    <title>Производство инструмента и средств индивидуальной защиты - ООО Защита труда</title>
+    <meta name="description" content="Торгово-производственна фирма Защита труда. Российский производитель средств защиты и инструмента: шпатели для затирки, лотки для метизов, наколенники, система выравнивания плики. " />
+    <meta name="keywords" content="шпатели для затирки, лотки для метизов, наколенники, система выравнивания плики" /> 
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link href="/css/slick.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+    <link href="/css/jquery.fancybox.min.css" rel="stylesheet">
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/animate.css" rel="stylesheet">
+	<meta name="yandex-verification" content="12b25a98a82e83b7" />
+	<meta name="yandex-verification" content="605cbbf8912d1b87" />
+  </head>
+  <body>
+
+    <!-- header -->
+    <header>
+      <div class="head-top" id="navbar">
+        <div class="container">
+          <a href="#" class="collapse-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </a>
+          <nav>
+            <a href="/about.html" class="nav-item">О компании</a>
+            <a href="/catalog.html" class="nav-item">Каталог</a>
+            <a href="/optovikam.html" class="nav-item">Оптовикам</a>
+            <a href="/granula.html" class="nav-item">Вторичная гранула</a>
+            <a href="/contacts.html" class="nav-item">Контакты</a>
+            <div class="right mob">
+              <a href="/contacts.html">125319 г. Москва ул. Черняховского д.2, оф. 4</a>
+              <a href="mailto:info@ztrud.ru">info@ztrud.ru</a>
+            </div>
+            <a href="tel:+74957712343" class="num mob">+7 (495) 771-23-43<span>Пн-Пт c 9.00 до 18.00</span></a>
+            <div class="media mob">Мы в соц. сетях: 
+              <a href="#"><img src="/images/icon/ico3.png" alt="#"></a>
+              <a href="#"><img src="/images/icon/ico4.png" alt="#"></a>
+            </div>
+          </nav>
+          <div class="right">
+            <a href="/contacts.html">125284 г. Москва ул. Черняховского д.2, оф. 4</a>
+            <a href="mailto:info@ztrud.ru">info@ztrud.ru</a>
+          </div>
+        </div>
+      </div>
+      <div class="container head-mdl">
+        <a href="/" class="logo"><img src="/images/logo.png" alt="#"><span>Производитель инструмента и <br>средств индивидуальной защиты</span></a>
+        <div class="media">Мы в соц. сетях: 
+          <a href="#"><img src="/images/icon/ico3.png" alt="#"></a>
+          <a href="#"><img src="/images/icon/ico4.png" alt="#"></a>
+        </div>
+        <div class="callback">
+          <a href="#" class="call-btn">Обратный звонок</a>
+          <a href="tel:+74957712343" class="num">+7 (495) 771-23-43<span>Пн-Пт c 9.00 до 18.00</span></a>
+        </div>
+      </div>
+    </header>
+    <!-- /header -->
+    <!-- hero -->
+    <div class="hero">
+      <h1><span>Производственная фирма </span>Защита Труда</h1>
+      <p>специализируется на изготовлении ручного инструмента и <br>средств индивидуальной защиты</p>
+      <img src="/images/hero/img1.png" alt="#" class="layer" data-speed="-75">
+      <img src="/images/hero/img2.png" alt="#" class="layer" data-speed="65">
+      <img src="/images/hero/img3.png" alt="#" class="layer" data-speed="55">
+      <img src="/images/hero/img4.png" alt="#" class="layer" data-speed="-50">
+      <img src="/images/hero/img5.png" alt="#" class="layer" data-speed="35">
+      <img src="/images/hero/img-6.png" alt="#" class="layer" data-speed="44">
+      <img src="/images/hero/img7.png" alt="#" class="layer" data-speed="-21">
+      <img src="/images/hero/img8.png" alt="#" class="layer" data-speed="20">
+      <img src="/images/hero/img9.png" alt="#" class="layer" data-speed="15">
+    </div>
+    <!-- /hero -->
+    <!-- product -->
+    <div class="container product">
+      <div class="main main-headline"> 
+        <h2 class="main-title">Наша продукция</h2>
+        <p class="main-p">Наша цель – обеспечение потребителей качественным продуктом по минимальной цене в самые кратчайшие сроки. Продукция имеет высокое качество, поэтому нам удаётся налаживать честное взаимовыгодное партнёрство с покупателями.</p>
+      </div>
+      <div class="flex-wrp">
+        <div class="item-wrp">
+          <a href="/catalog/product/1.html" class="item">
+            <span class="img-wrp"><img src="/images/img1.jpg" alt="#"></span>
+            <span class="text">
+              <h3>Шпатели</h3>
+              <p>Гибкие ручные инструменты для проведения финишных отделочных работ</p>
+            </span>
+          </a>
+        </div>
+        <div class="item-wrp">
+          <a href="/catalog/product/3.html" class="item">
+          <span class="img-wrp"><img src="/images/img2.jpg" alt="#"></span>
+          <span class="text">
+            <h3>Лоток для метизов</h3>
+            <p>Оптимальная конструкция передней части для удобного вынимания метизов</p>
+          </span>
+          </a>
+        </div>
+        <div class="item-wrp">
+          <a href="/catalog/product/31.html" class="item">
+          <span class="img-wrp"><img src="/images/img3.jpg" alt="#"></span>
+          <span class="text">
+            <h3>Присоска вакуумная резиновая</h3>
+            <p>Надежно фиксирует груз с гладкой поверхностью</p>
+          </span>
+          </a>
+        </div>
+        <div class="item-wrp">
+          <a href="/catalog/product/32.html" class="item">
+          <span class="img-wrp"><img src="/images/img4.jpg" alt="#"></span>
+          <span class="text">
+            <h3>Наколенники защитные</h3>
+            <p>Защитные наколенники  позволяют уберечь колени от ссадин и ушибов</p>
+          </span>
+          </a>
+        </div>
+        <div class="item-wrp">
+          <a href="/catalog/product/4.html" class="item">
+          <span class="img-wrp"><img src="/images/img5.jpg" alt="#"></span>
+          <span class="text">
+            <h3>Система <br>выравнивания плитки</h3>
+            <p>Используется для выравнивания поверхности по плоскости при укладке</p>
+          </span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- /product -->
+
+    <!-- steps -->
+    <div class="steps">
+      <div class="container">
+        <div class="main main-headline"> 
+          <h2 class="main-title">Схема взаимодействия</h2>
+        </div>
+        <div class="flex-wrp">
+          <div class="item-wrp wow bounceInUp" data-wow-delay="0s">
+            <div class="item">
+              <img src="/images/icon/ico6.png" alt="#">
+              <h3>Вы оставляете заявку</h3>
+              <p>По телефону, электронной почте или через сайт</p>
+            </div>
+          </div>
+          <div class="item-wrp wow bounceInUp" data-wow-delay=".1s">
+            <div class="item">
+              <img src="/images/icon/ico7.png" alt="#">
+              <h3>Мы связываемся с вами</h3>
+              <p>Рассказываем все условия сотрудничества и экономическую выгоду</p>
+            </div>
+          </div>
+          <div class="item-wrp wow bounceInUp" data-wow-delay="0s">
+            <div class="item">
+              <img src="/images/icon/ico8.png" alt="#">
+              <h3>Высылаем образцы продукции</h3>
+              <p>Мы учитываем прошлый опыт, создаем прозрачность сделок, увеличиваем их скорость</p>
+            </div>
+          </div>
+          <div class="item-wrp wow bounceInUp" data-wow-delay=".1s">
+            <div class="item">
+              <img src="/images/icon/ico9.png" alt="#">
+              <h3>Заключаем <br>договор</h3>
+              <p>Мы гарантируем четкость и быстроту поставок, открытую ценовую политику</p>
+            </div>
+          </div>
+          <div class="item-wrp wow bounceInUp" data-wow-delay="0s">
+            <div class="item">
+              <img src="/images/icon/ico10.png" alt="#">
+              <h3>Начинаем сотрудничество</h3>
+              <p>Мы предоставляет взаимовыгодные условия партнерства</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form wow bounceInUp" data-wow-delay="0s">
+          <form>
+            <div class="row">
+              <div class="col-md-6 form-cnt">
+                <h3>Наша цель</h3>
+                <p>Наша цель – обеспечение потребителей качественным продуктом по минимальной цене в самые кратчайшие сроки. </p>
+              </div>
+              <div class="col-md-6 form-cnt">
+                <h4>Получите полную информацию пошему вопросу</h4>
+                <div class="input-wrap">
+                  <div class="item"><input type="text" placeholder="Имя"></div>
+                  <div class="item"><input type="tel" placeholder="Ваш номер"></div>
+                  <div class="item"><input type="submit" value="Обратный звонок"></div>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>    
+      </div>
+    </div>
+    <!-- /steps -->
+
+    <!-- about -->
+    <div class="container about">
+      <div class="main-sm main-headline"> 
+        <h2 class="main-title">О компании</h2>
+      </div>      
+      <div class="row">
+        <div class="col-md-6">
+          <div class="img-wrp">
+            <img src="/images/img6.jpg" alt="#">
+          </div>
+          <p>Компания ООО «ЗАЩИТА ТРУДА» основана в 2011 году командой профессионалов, главной целью которых является разработка и производство современного ручного инструмента и средств индивидуальной защиты.</p>
+          <p>Наша цель – обеспечение потребителей качественным продуктом по минимальной цене в самые кратчайшие сроки. </p>
+		  <p>Наша основная производственная площадка находится в Ростовской области, доставка продукции осуществляется во все регионы России через собственную службу доставки либо через разветвленную сеть продаж наших дистрибьюторов.</p>
+        </div>
+        <div class="col-md-6">
+          <h3>Мы проводим большую работу по взаимодействию с нашими клиентами и развитию современного производства.</h3>
+		  <p>Компания «Защита труда» — это стремительно развивающееся предприятие, которое постоянно проводит модернизацию, расширяет ассортимент и увеличивает объемы выпуска продукции. Производство ведется на новейшем оборудовании с использованием качественного сырья и расходных материалов, поэтому продукция получается высочайшего европейского уровня. Ассортимент постоянно обновляется и сегодня насчитывает несколько десятков наименований, в т.ч. шпатели, лотки для метизов, вакумные присоски, системы выравнивания плитки, наколенники защитные и т.д.</p>
+		  <p>Профессиональная команда специалистов, широкий ассортимент продукции и индивидуальный подход.</p>
+          <div class="stat">
+            <div class="item"><span>> 10 лет</span>на рынке производства</div>
+            <div class="item"><span>10 млн.</span>едениц продукции произведено</div>
+            <div class="item"><span>> 100 % </span>качество продукции</div>
+            <div class="item"><span>Более 10</span>дистрибьюторов</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- /about -->
+
+    <!-- eco -->
+    <div class="eco"> 
+      <div class="container"> 
+        <div class="top-line">
+          <div class="left">
+            <h2>Производство вторичной гранулы <span>Достойное качество — достойная цена!</span></h2>
+            <p>Большое количество отходов пластика создает серьезную экологическую угрозу.<br>Вопрос решается производством вторичной гранулы из отходов пластика.<br>Полученный материал гораздо дешевле, чем первичное сырье для изготовления пластиковых изделий, а процесс рециклинга — экологически безопасен</p>
+          </div>
+          <div class="ico-wrp">
+            <img src="/images/icon/ico11.png" alt="#" class="wow bounceInUp" data-wow-delay="0s">
+            <img src="/images/icon/ico12.png" alt="#" class="wow bounceInUp" data-wow-delay=".1s">
+            <img src="/images/icon/ico13.png" alt="#" class="wow bounceInUp" data-wow-delay=".2s">
+          </div>
+        </div>
+        <div class="bt-line">
+          <h3 class="wow bounceInUp" data-wow-delay=".1s">Преимущества «вторички»</h3>
+          <div class="item wow bounceInUp" data-wow-delay=".1s">
+            <h4>Экономическая выгода –</h4>
+            <p>на изготовление тратится меньше финансовых ресурсов, что значительно влияет на конечную стоимость продукта</p>
+          </div>
+          <div class="item wow bounceInUp" data-wow-delay=".3s">
+            <h4>Защита экологии –</h4>
+            <p>сырьем для производства по сути служит мусор</p>
+          </div>
+          <div class="item wow bounceInUp" data-wow-delay="0s">
+            <h4>Простота технологий –</h4>
+            <p>нет необходимости в сложных технологических процессах и оборудовании</p>
+          </div>
+        </div>
+      </div>
+    </div> 
+    <!-- /eco -->
+
+    <!-- advantages -->
+    <div class="container advantages">
+      <div class="row">
+        <div class="col col-md-6">
+          <div class="main-sm main-headline"> 
+            <h2 class="main-title">Лицензии</h2>
+          </div>
+          <div class="slider-wrp">
+            <div class="adv-slider">
+              <a href="images/img7.jpg" class="slide" data-fancybox><img src="/images/img7.jpg" alt="#"></a>
+              <a href="images/img7.jpg" class="slide" data-fancybox><img src="/images/img7.jpg" alt="#"></a>
+              <a href="images/img7.jpg" class="slide" data-fancybox><img src="/images/img7.jpg" alt="#"></a>
+            </div>
+          </div>
+        </div>
+        <div class="col col-md-6">
+          <div class="main-sm main-headline"> 
+            <h2 class="main-title">Качество продукции</h2>
+          </div>
+          <ul>
+            <li>
+              <span class="img-wrp"><img src="/images/icon/ico15.png" alt="#"></span>
+              <p>Продукция <span>высокого качества</span></p>
+            </li>
+            <li>
+              <span class="img-wrp"><img src="/images/icon/ico16.png" alt="#"></span>
+              <p>Контроль <span>за входящим сырьем</span></p>
+            </li>
+            <li>
+              <span class="img-wrp"><img src="/images/icon/ico17.png" alt="#"></span>
+              <p>Российское <span>производство</span></p>
+            </li>
+            <li>
+              <span class="img-wrp"><img src="/images/icon/ico18.png" alt="#"></span>
+              <p>В наличии  <span>всегда на складе</span></p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- /advantages -->
+    <!-- map -->
+    <div class="map">
+      <div style="position:relative;overflow:hidden;">
+	  <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A471b0417be36f2b512d4f88af3f018425af82c20489ef369e7db2939b5e6bae9&amp;width=100%25&amp;height=400&amp;lang=ru_RU&amp;scroll=true"></script>
+	  </div>
+      <div class="map-text">
+        <div class="main-sm main-headline"> 
+          <h2 class="main-title">Контакты</h2>
+        </div>
+        <a href="tel:+74957712343" class="tel">+7 (495) 771-23-43<span></span></a>
+        <a href="#" class="pin">125319 г. Москва ул. Черняховского д.2, оф. 4</a>
+        <a href="#" class="mail">info@ztrud.ru </a>
+      </div>
+    </div>
+    <!-- /map -->
+ 
+    <!-- footer -->
+    <footer>
+      <div class="container"> 
+        <div class="left">  
+          <a href="/" class="logo"><img src="/images/logo.png" alt="Защита Труда"></a>
+          <nav>
+            <a href="/about.html" class="nav-item">О компании</a>
+            <a href="/catalog.html" class="nav-item">Каталог</a>
+            <a href="#" class="nav-item">Оптовикам</a>
+            <a href="#" class="nav-item">Вторичная гранула</a>
+            <a href="/contacts.html" class="nav-item">Контакты</a>
+          </nav>
+        </div>  
+        <a href="https://krk-media.ru" class="krk"><img src="/images/krk.png" alt="Создание интернет сайтов"></a>
+      </div>
+    </footer> 
+    <!-- /footer -->
+	
+	<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(89452887, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/89452887" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+    <!-- jQuery -->
+    <script src="/js/jquery.min.js"></script>
+    <!-- Plugins&Scripts -->
+    <script src="/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/jquery.fancybox.min.js"></script>
+    <script src="/js/slick.min.js"></script>
+    <script src="/js/wow.min.js"></script>
+    <script src="/js/func.js"></script>
+  </body>
+</html> 
